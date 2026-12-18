@@ -1,0 +1,29 @@
+
+{
+  "name": "SauceDemo Product Workflow",
+
+  "baseUrl": "https://www.saucedemo.com/",
+
+  "steps": [
+    {
+      "keyword": "navigate",
+      "url": "https://www.saucedemo.com/"
+    },
+    {
+      "keyword": "login",
+      "dataKey": "validUser"
+    },
+    {
+      "keyword": "verifyTitle",
+      "expected": "Products"
+    },
+    {
+      "keyword": "verifyProduct",
+      "dataKey": "backpack"
+    },
+    {
+      "keyword": "addToCart",
+      "product": "Sauce Labs Backpack"
+    }
+  ]
+}
